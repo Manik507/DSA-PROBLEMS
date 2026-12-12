@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/ap-term--150919/1?selectedLang=java&source=java-programming">AP Term</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given three integers <strong>a, d</strong> and <strong>n.&nbsp;</strong>Where a is the first term, d is the common difference of an A.P.<strong> </strong></span><span style="font-size: 18px;">Calculate the nth<strong><sub>&nbsp;</sub></strong>term of A.P.&nbsp;<br></span></p><p><span style="font-size: 18px;"><strong>Examples:&nbsp;</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>a = 5, d = 2, n = 5 
+<strong>Output: </strong>13 
+<strong>Explanation: </strong></span><span style="font-size: 18px;">The terms are 5, 7, 9, 11, 13. The 5th term is 13. </span></pre><pre><span style="font-size: 18px;"><strong>Input: </strong>a = 10, d = 10, n = 101 
+<strong>Output: </strong>1010 
+<strong>Explanation: </strong>The terms are 10, 20, 30, and so on. Each term is 10 more than the previous one, so the 101st term is 10 + 100 * 10 = 1010. </span>
+</pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;
